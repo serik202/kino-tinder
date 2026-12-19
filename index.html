@@ -975,7 +975,7 @@
         '<div class="screen">' +
           '<div class="welcome-card">' +
             '<span class="welcome-emoji">🎬❤️</span>' +
-            '<h1>Серафим уже выбрал фильмы — теперь твоя очередь!</h1>' +
+            '<h1>Первая часть выбора готова — теперь твоя очередь!</h1>' +
             '<p>Листай подборку «' + escapeHtml(LIST.title || "") + '» (' + TOTAL + '): свайп вправо (или ♡) — хочешь посмотреть, влево (или ✕) — мимо. В конце сразу покажем, что у вас совпало.</p>' +
             '<button id="startP2Btn" class="btn btn-primary">Поехали!</button>' +
           '</div>' +
@@ -1201,10 +1201,10 @@
         '<div class="screen">' +
           '<div class="hero-banner">' +
             '<h1>Твой выбор готов! 🎬</h1>' +
-            '<p>Ты выбрал <strong>' + liked.length + '</strong> из ' + TOTAL + ' фильмов. Отправь ссылку жене — её лайки сразу сравнятся с твоими.</p>' +
+            '<p>Выбрано <strong>' + liked.length + '</strong> из ' + TOTAL + ' фильмов. Отправь ссылку половинке — ваши лайки сразу сравнятся.</p>' +
           '</div>' +
           '<div class="cta-stack">' +
-            '<button id="shareToWifeBtn" class="btn btn-primary">💌 Отправить ссылку жене</button>' +
+            '<button id="shareToWifeBtn" class="btn btn-primary">💌 Отправить ссылку половинке</button>' +
             '<button id="copyLinkBtn" class="btn btn-secondary">🔗 Скопировать ссылку</button>' +
           '</div>' +
           (liked.length
@@ -1267,7 +1267,7 @@
           '</div>' +
           '<div class="cta-stack">' +
             '<button id="shareResultBtn" class="btn btn-primary">' +
-              (isSharedView ? "🔗 Поделиться результатом" : "💌 Отправить результат Серафиму") +
+              (isSharedView ? "🔗 Поделиться результатом" : "💌 Отправить результат обратно") +
             '</button>' +
             (matches.length > 0
               ? '<button id="copyListBtn" class="btn btn-secondary">📋 Скопировать список совпадений</button>'
@@ -1281,7 +1281,7 @@
             (p2Arr.length ? renderMovieListHtml(p2Arr) : '<div class="empty-box" style="margin-top:10px;margin-bottom:0">Ничего не выбрано</div>') +
           '</details>' +
           '<details class="collapsible">' +
-            '<summary>Выбор Серафима (' + p1Arr.length + ')</summary>' +
+            '<summary>Выбор первого участника (' + p1Arr.length + ')</summary>' +
             (p1Arr.length ? renderMovieListHtml(p1Arr) : '<div class="empty-box" style="margin-top:10px;margin-bottom:0">Ничего не выбрано</div>') +
           '</details>' +
           '<div class="cta-stack" style="margin-top:6px">' +
